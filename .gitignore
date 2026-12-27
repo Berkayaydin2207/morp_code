@@ -1,0 +1,8 @@
+build/
+*.exe
+*.o
+*.d
+.*.wbproj
+.*.jpg
+webots/sonuclar/*
+!webots/sonuclar/buraya_yazilir.txt
