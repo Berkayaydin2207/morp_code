@@ -1,0 +1,10 @@
+Senaryo: rapor_odasi
+Ulasilabilir zemin: 16.91 m2
+Temizlik suresi: 12.3 dakika
+Kapsama, agiz + yan firca: %96.0
+Kapsama, yalniz agiz: %88.3
+%90 kapsamaya ulasma: 9.3 dakika (-1: ulasilmadi)
+Gidilen yol: 115 m
+Konum hatasi: ortalama 1.8 cm, en buyuk 2.1 cm
+Tampon temasi: 0
+Haritada olmayan engel algilama: 0

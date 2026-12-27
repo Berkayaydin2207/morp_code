@@ -1,0 +1,10 @@
+Senaryo: yeni_engel
+Ulasilabilir zemin: 16.15 m2
+Temizlik suresi: 12.9 dakika
+Kapsama, agiz + yan firca: %96.0
+Kapsama, yalniz agiz: %87.2
+%90 kapsamaya ulasma: 9.3 dakika (-1: ulasilmadi)
+Gidilen yol: 115 m
+Konum hatasi: ortalama 1.8 cm, en buyuk 2.1 cm
+Tampon temasi: 0
+Haritada olmayan engel algilama: 2

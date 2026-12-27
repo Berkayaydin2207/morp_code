@@ -1,0 +1,10 @@
+Senaryo: odometri
+Ulasilabilir zemin: 16.26 m2
+Temizlik suresi: 15.0 dakika
+Kapsama, agiz + yan firca: %51.0
+Kapsama, yalniz agiz: %43.2
+%90 kapsamaya ulasma: -1.0 dakika (-1: ulasilmadi)
+Gidilen yol: 98 m
+Konum hatasi: ortalama 190.2 cm, en buyuk 330.4 cm
+Tampon temasi: 204
+Haritada olmayan engel algilama: 0

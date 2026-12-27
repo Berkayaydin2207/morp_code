@@ -1,0 +1,10 @@
+Senaryo: supurge
+Ulasilabilir zemin: 16.26 m2
+Temizlik suresi: 12.2 dakika
+Kapsama, agiz + yan firca: %96.2
+Kapsama, yalniz agiz: %88.2
+%90 kapsamaya ulasma: 9.1 dakika (-1: ulasilmadi)
+Gidilen yol: 113 m
+Konum hatasi: ortalama 1.8 cm, en buyuk 2.1 cm
+Tampon temasi: 0
+Haritada olmayan engel algilama: 0
